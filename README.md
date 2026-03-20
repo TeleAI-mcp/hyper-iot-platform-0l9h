@@ -1,2 +1,3 @@
-# hyper-iot-platform-0l9h
+# Hyper Iot Platform 0L9H
+
 A repository to test GitHub automation for issue management.
